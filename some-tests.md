@@ -1,6 +1,16 @@
 
 here is some text.
 
+here is a list:
+* item 1
+* item 2
+
+here is another list:
+
+1. item cweeeeeee
+2. item defcewvcer
+3. item cccccccccccsdeew
+
 here is some code block indented by four spaces:
 
     // some mad code
