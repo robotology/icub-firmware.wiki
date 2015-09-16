@@ -24,4 +24,4 @@ however, the mode used in issues, aka icub-firmware-build#3, does not work.
 
 also: the link to a SHA as used in issues does not work: SHA: a5c3785ed8d6a35868bc169f07e40e889087fd2e
 
-
+here is link to another page: [another page](https://github.com/robotology/icub-firmware/wiki/another-page)
