@@ -25,6 +25,16 @@ int n = 0;
 for(int j=0; n<j; j=++n) { n = j; }
 ```
 
+here is some C code with highlights:
+
+```c
+#define N 10
+// ok, now we do business
+/* ;-) */
+int res = 0;
+int j = 0;
+for(j=0; j<N; j++) { res += j; }
+```
 see [more tips](https://help.github.com/articles/github-flavored-markdown/).
 
 here is the link to an issue in icub-firmware-build with a link: [issue-3](https://github.com/robotology/icub-firmware-build/issues/3)
