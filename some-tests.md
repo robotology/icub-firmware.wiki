@@ -46,3 +46,6 @@ if i reference only #3 of this repository what does it happen? nothing.
 also: the link to a SHA as used in issues does not work: SHA: a5c3785ed8d6a35868bc169f07e40e889087fd2e
 
 here is link to another page: [another page](https://github.com/robotology/icub-firmware/wiki/another-page)
+
+
+here is a redmine issue: [redmine#607](https://redmine.icub.iit.local/issues/607)
