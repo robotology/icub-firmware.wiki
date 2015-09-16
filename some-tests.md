@@ -15,7 +15,7 @@ int n = 0;
 for(int j=0; n<j; j=++n) { n = j; }
 ```
 
-see [tips](https://help.github.com/articles/github-flavored-markdown/) for more tips.
+see [more tips](https://help.github.com/articles/github-flavored-markdown/).
 
 here is the link to an issue in icub-firmware-build with a link: [issue-3](https://github.com/robotology/icub-firmware-build/issues/3)
 
