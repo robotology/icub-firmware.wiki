@@ -39,7 +39,8 @@ see [more tips](https://help.github.com/articles/github-flavored-markdown/).
 
 here is the link to an issue in icub-firmware-build with a link: [issue-3](https://github.com/robotology/icub-firmware-build/issues/3)
 
-however, the mode used in issues, aka icub-firmware-build#3, does not work.
+however, the mode used in issues, aka robotology/icub-firmware-build#3, or ../icub-firmware-build#3 does not work.
+if i reference only #3 of this repository what does it happen? nothing.
 
 also: the link to a SHA as used in issues does not work: SHA: a5c3785ed8d6a35868bc169f07e40e889087fd2e
 
