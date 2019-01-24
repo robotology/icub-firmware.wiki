@@ -4,4 +4,7 @@ here is a [test page.](https://github.com/robotology/icub-firmware/wiki/some-tes
 
 ## Documentation 
 
-[CAN and ETH Protocols](https://github.com/robotology/icub-firmware/tree/devel/emBODY/eBdocs/arch-arm)
+[CAN Protocol for Sensor Boards](https://github.com/robotology/icub-firmware/blob/devel/emBODY/eBdocs/arch-arm/TSD-ICUBUNIT-canprotocol-sensorboards.docx)
+
+
+
